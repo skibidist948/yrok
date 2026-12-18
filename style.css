@@ -1,0 +1,15 @@
+.foto{height: 400px;width: 600px;}
+.tabl1text{border: 1px solid;background-color: aliceblue;text-align: center;}
+.sleep{text-decoration: none;}
+.slep{border: 1px solid;
+    border-collapse: collapse;
+    text-decoration: none;
+    color: black;
+    margin-left: 20px;
+    font-size: 25;
+    background-color: white;}
+    td{border-right: 1px solid;}
+    .kryg{border-radius: 1000px;width: 250px; height: 250px; border: none}
+.texttabl{text-align: center;}
+.foto2{height: 300px;width: 500px;}
+.yandex{height: 60px;width: 140px;}
